@@ -1,4 +1,4 @@
-// Verilog for library /import/yukari1/lrburle/OSU_180/char/liberate/VERILOG/gf180mcu_osu_sc_gp12t3v3_TT_25C.ccs created by Liberate 23.1.1.221.isr1 on Tue Nov 24 22:28:51 2026 for SDF version 2.1
+// Verilog for library /import/yukari1/lrburle/OSU_180/char/liberate/VERILOG/gf180mcu_osu_sc_gp12t3v3_TT_25C.ccs created by Liberate 23.1.1.221.isr1 on Mon Nov 30 21:23:59 2026 for SDF version 2.1
 
 // type:  
 `timescale 1ns/10ps
@@ -806,6 +806,40 @@ endmodule
 // type:  
 `timescale 1ns/10ps
 `celldefine
+module gf180mcu_osu_sc_gp12t3v3__lshifdown (Y, A);
+	output Y;
+	input A;
+
+	// Function
+	buf (Y, A);
+
+	// Timing
+	specify
+		(A => Y) = 0;
+	endspecify
+endmodule
+`endcelldefine
+
+// type:  
+`timescale 1ns/10ps
+`celldefine
+module gf180mcu_osu_sc_gp12t3v3__lshifup (Y, A);
+	output Y;
+	input A;
+
+	// Function
+	buf (Y, A);
+
+	// Timing
+	specify
+		(A => Y) = 0;
+	endspecify
+endmodule
+`endcelldefine
+
+// type:  
+`timescale 1ns/10ps
+`celldefine
 module gf180mcu_osu_sc_gp12t3v3__nand2_1 (Y, A, B);
 	output Y;
 	input A, B;
@@ -1504,7 +1538,7 @@ endprimitive
 `endif
 
 // ---- merged from gf180mcu_osu_sc_gp12t3v3_TT_25C.ccs_mux.v ----
-// Verilog for library /import/yukari1/lrburle/OSU_180/char/liberate/VERILOG/gf180mcu_osu_sc_gp12t3v3_TT_25C.ccs_mux created by Liberate 23.1.1.221.isr1 on Tue Nov 24 22:28:07 2026 for SDF version 2.1
+// Verilog for library /import/yukari1/lrburle/OSU_180/char/liberate/VERILOG/gf180mcu_osu_sc_gp12t3v3_TT_25C.ccs_mux created by Liberate 23.1.1.221.isr1 on Mon Nov 30 21:23:14 2026 for SDF version 2.1
 
 // type:  
 `timescale 1ns/10ps

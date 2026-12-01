@@ -72,4 +72,5 @@ port 4 n
 << properties >>
 string MASKHINTS_NPLUS 0 121 48 126
 string MASKHINTS_PPLUS 0 0 48 5
+string LEFclass core ANTENNACELL
 << end >>

@@ -70,6 +70,7 @@ port 2 n
 rlabel metal1 14 34 19 117 1 I
 port 4 n
 << properties >>
+string LEFclass core ANTENNACELL
 string MASKHINTS_NPLUS 0 156 36 168
 string MASKHINTS_PPLUS 0 0 36 12
 << end >>
