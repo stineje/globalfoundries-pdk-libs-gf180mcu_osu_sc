@@ -1,8 +1,8 @@
 /* merged by merge_lib.pl: gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs.nomux.lib + cells of gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs_mux.lib */
 library (gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs) {
-  /* Models written by Liberate 23.1.1.221.isr1 from Cadence Design Systems, Inc. on Mon Nov 30 21:31:57 2026 */
+  /* Models written by Liberate 23.1.1.221.isr1 from Cadence Design Systems, Inc. on Tue Dec  1 19:53:59 2026 */
   comment : "";
-  date : "$Date: Mon Nov 30 21:31:12 2026 $";
+  date : "$Date: Tue Dec  1 19:53:15 2026 $";
   revision : "1.0";
   delay_model : table_lookup;
   capacitive_load_unit (1,pf);

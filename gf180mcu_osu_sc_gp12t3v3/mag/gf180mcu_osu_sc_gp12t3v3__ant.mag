@@ -13,7 +13,7 @@
 # limitations under the License.
 magic
 tech gf180mcuC
-timestamp 1780669168
+timestamp 1796170538
 << nwell >>
 rect 0 104 36 168
 << psubdiff >>
@@ -58,10 +58,10 @@ rect 12 39 21 41
 rect 12 34 14 39
 rect 19 34 21 39
 rect 12 32 21 34
-rect 0 10 30 12
+rect 0 10 36 12
 rect 0 5 11 10
-rect 16 5 30 10
-rect 0 0 30 5
+rect 16 5 36 10
+rect 0 0 36 5
 << labels >>
 rlabel metal1 13 7 13 7 1 VSS
 port 3 n
