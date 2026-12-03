@@ -1,8 +1,8 @@
 /* merged by merge_lib.pl: gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs.nomux.lib + cells of gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs_mux.lib */
 library (gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs) {
-  /* Models written by Liberate 23.1.1.221.isr1 from Cadence Design Systems, Inc. on Tue Dec  1 19:53:59 2026 */
+  /* Models written by Liberate 23.1.1.221.isr1 from Cadence Design Systems, Inc. on Wed Dec  2 20:50:12 2026 */
   comment : "";
-  date : "$Date: Tue Dec  1 19:53:15 2026 $";
+  date : "$Date: Wed Dec  2 20:49:27 2026 $";
   revision : "1.0";
   delay_model : table_lookup;
   capacitive_load_unit (1,pf);
@@ -137190,35 +137190,62 @@ library (gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs) {
       related_ground_pin : VSS;
       related_power_pin : VDD;
       max_transition : 2;
-      capacitance : 0.116149;
-      rise_capacitance : 0.110304;
-      rise_capacitance_range (0.00134794, 0.110304);
-      fall_capacitance : 0.116149;
-      fall_capacitance_range (0.00134794, 0.116149);
+      capacitance : 0.009572;
+      rise_capacitance : 0.009572;
+      rise_capacitance_range (0.002858, 0.009572);
+      fall_capacitance : 0.009572;
+      fall_capacitance_range (0.002858, 0.009572);
       receiver_capacitance () {
-        when : "Sel";
+        when : "!Sel";
         receiver_capacitance1_rise (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.0013283, 0.00133539, 0.00133799, 0.00133946, 0.00134019, 0.00134048" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
           );
         }
         receiver_capacitance2_rise (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.00133373, 0.00132603, 0.00132649, 0.00132634, 0.00132638, 0.00132637" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
           );
         }
         receiver_capacitance1_fall (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.00134699, 0.00135409, 0.00135693, 0.00135849, 0.00135923, 0.00135954" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
           );
         }
         receiver_capacitance2_fall (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.00131983, 0.00131529, 0.00131563, 0.00131545, 0.00131558, 0.00131554" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
+          );
+        }
+      }
+      receiver_capacitance () {
+        when : "Sel";
+        receiver_capacitance1_rise (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
+          );
+        }
+        receiver_capacitance2_rise (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
+          );
+        }
+        receiver_capacitance1_fall (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
+          );
+        }
+        receiver_capacitance2_fall (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
           );
         }
       }
@@ -137260,35 +137287,62 @@ library (gf180mcu_osu_sc_gp9t3v3_TT_25C.ccs) {
       related_ground_pin : VSS;
       related_power_pin : VDD;
       max_transition : 2;
-      capacitance : 0.116177;
-      rise_capacitance : 0.11025;
-      rise_capacitance_range (0.00134659, 0.11025);
-      fall_capacitance : 0.116177;
-      fall_capacitance_range (0.00134707, 0.116177);
+      capacitance : 0.009572;
+      rise_capacitance : 0.009572;
+      rise_capacitance_range (0.002858, 0.009572);
+      fall_capacitance : 0.009572;
+      fall_capacitance_range (0.002858, 0.009572);
       receiver_capacitance () {
-        when : "!Sel";
+        when : "Sel";
         receiver_capacitance1_rise (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.00132618, 0.00133457, 0.00133745, 0.00133921, 0.00134006, 0.00134041" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
           );
         }
         receiver_capacitance2_rise (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.00132952, 0.00132594, 0.00132637, 0.00132629, 0.00132636, 0.00132635" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
           );
         }
         receiver_capacitance1_fall (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.00134481, 0.00135351, 0.00135639, 0.00135824, 0.0013591, 0.00135946" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
           );
         }
         receiver_capacitance2_fall (receiver_cap_mux_power_template) {
           index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
           values ( \
-            "0.00131842, 0.00131522, 0.0013157, 0.00131549, 0.00131559, 0.00131555" \
+            "0.009572, 0.009572, 0.009572, 0.009572, 0.009572, 0.009572" \
+          );
+        }
+      }
+      receiver_capacitance () {
+        when : "!Sel";
+        receiver_capacitance1_rise (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
+          );
+        }
+        receiver_capacitance2_rise (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
+          );
+        }
+        receiver_capacitance1_fall (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
+          );
+        }
+        receiver_capacitance2_fall (receiver_cap_mux_power_template) {
+          index_1 ("0.0706, 0.15, 0.3, 0.6, 1.2, 2");
+          values ( \
+            "0.002858, 0.002858, 0.002858, 0.002858, 0.002858, 0.002858" \
           );
         }
       }
